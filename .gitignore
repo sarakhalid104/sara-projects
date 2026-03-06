@@ -1,0 +1,5 @@
+.env
+venv/
+reports/
+node_modules/
+input/
